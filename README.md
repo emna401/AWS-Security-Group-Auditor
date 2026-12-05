@@ -4,7 +4,10 @@
 
 L'objectif est d'améliorer la sécurité des infrastructures AWS en détectant les mauvaises configurations réseau et en proposant des recommandations de remédiation.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.8%2B-blue?logo=python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)" alt="Python">   \<img src="[https://img.shields.io/badge/AWS-Boto3-orange?logo=amazonaws](https://img.shields.io/badge/AWS-Boto3-orange?logo=amazonaws)" alt="AWS Boto3">   \<img src="[https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)" alt="MIT License">   \<img src="[https://img.shields.io/badge/Cloud-Security-blue](https://img.shields.io/badge/Cloud-Security-blue)" alt="Cloud Security"> \</p>
+<img src="[https://img.shields.io/badge/Python-3.8%2B-blue?logo=python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)" alt="Python">   
+<img src="[https://img.shields.io/badge/AWS-Boto3-orange?logo=amazonaws](https://img.shields.io/badge/AWS-Boto3-orange?logo=amazonaws)" alt="AWS Boto3">  
+<img src="[https://img.shields.io/badge/License-MIT-green](https://img.shields.io/badge/License-MIT-green)" alt="MIT License">   
+<img src="[https://img.shields.io/badge/Cloud-Security-blue](https://img.shields.io/badge/Cloud-Security-blue)" alt="Cloud Security"> 
 
 ---
 
